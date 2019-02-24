@@ -1,9 +1,19 @@
 === Cпонсор проекту (Project Sponsor) ===
 * Sluzhynskyi Danylo 
 === Бізнес потреба (Business Need) ===
-==== 
-* Покращити обслуговування клієнтів.
+
+==== * Покращити обслуговування клієнтів.
 * Спростити процес використовування сайту Wolframalpha.com
 * Збільшити цільову аудиторію.
-* Створення WYSIWYG (what you see is what you get)
- ====
+* Створення WYSIWYG (what you see is what you get)====
+===  Бізнес вимоги (Business Requirements) === 
+* Динамчна візуалізація  математичних виразів
+* Переведення даних у мову wolframalha
+* Підттримує можливість вводу даних через virtual keyboard
+
+=== Бізнес вигоди (Business Value)  ===
+* Збільшення частки ринку
+
+=== Питання та обмеження (Special issues or Constraints) ===
+*  Реченець роботи 12 травня 2019 року.
+
