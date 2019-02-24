@@ -1,5 +1,5 @@
 === Cпонсор проекту (Project Sponsor) ===
-==== Sluzhynskyi Danylo ====
+* Sluzhynskyi Danylo 
 === Бізнес потреба (Business Need) ===
 ==== 
 * Покращити обслуговування клієнтів.
