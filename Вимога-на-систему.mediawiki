@@ -1,1 +1,9 @@
- Спонсор проекту (Project Sponsor) 
+=== Cпонсор проекту (Project Sponsor) ===
+==== Sluzhynskyi Danylo ====
+=== Бізнес потреба (Business Need) ===
+==== 
+* Покращити обслуговування клієнтів.
+* Спростити процес використовування сайту Wolframalpha.com
+* Збільшити цільову аудиторію.
+* Створення WYSIWYG (what you see is what you get)
+ ====
