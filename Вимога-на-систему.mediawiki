@@ -2,10 +2,10 @@
 * Sluzhynskyi Danylo 
 === Бізнес потреба (Business Need) ===
 
-==== * Покращити обслуговування клієнтів.
+* Покращити обслуговування клієнтів.
 * Спростити процес використовування сайту Wolframalpha.com
 * Збільшити цільову аудиторію.
-* Створення WYSIWYG (what you see is what you get)====
+* Створення WYSIWYG (what you see is what you get)
 ===  Бізнес вимоги (Business Requirements) === 
 * Динамчна візуалізація  математичних виразів
 * Переведення даних у мову wolframalha
