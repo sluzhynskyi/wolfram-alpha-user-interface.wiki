@@ -4,4 +4,4 @@
 
 ----
 ===3.5, 3.6 Діаграми класів===
-[[https://user-images.githubusercontent.com/44615981/56461191-518ef880-63b7-11e9-8701-bf3e25a903c3.png]]
+[[https://user-images.githubusercontent.com/44615981/56461442-eac00e00-63bb-11e9-8ed3-faf3b2e352d0.png]]
